@@ -1,8 +1,6 @@
 Music-Morphe (arm64-v8a): 9.35.54  
 Music-Morphe (arm-v7a): 9.35.54  
 Reddit-Morphe: 2026.40.0  
-Twitter (arm64-v8a): 12.19.1-release.0  
-Twitter (arm-v7a): 12.19.1-release.0  
 YouTube-Morphe (arm64-v8a): 21.35.448  
 YouTube-Morphe (arm-v7a): 21.35.448  
 
@@ -11,9 +9,10 @@ Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and
 
 [revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)
   
-Patches: crimera/patches-3.12.0.mpp  
-[Changelog](https://github.com/crimera/piko/releases/tag/v3.12.0)
+Patches: MorpheApp/patches-2.7.0.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0)
 
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: MorpheApp/patches-2.6.0.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0)  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
+
+Skipped:  
+Patches: crimera/patches-3.12.0.mpp    
